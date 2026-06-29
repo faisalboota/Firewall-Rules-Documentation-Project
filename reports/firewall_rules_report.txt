@@ -1,0 +1,39 @@
+=====================================
+ Firewall Rules Documentation Report
+=====================================
+
+Date & Time: 2026-06-30 00:36:16
+
+-------------------------------------
+Rule ID     : 1
+Protocol    : TCP
+Port        : 80
+Action      : Allow
+Description : HTTP Traffic
+-------------------------------------
+Rule ID     : 2
+Protocol    : TCP
+Port        : 443
+Action      : Allow
+Description : HTTPS Traffic
+-------------------------------------
+Rule ID     : 3
+Protocol    : TCP
+Port        : 22
+Action      : Allow
+Description : SSH Access
+-------------------------------------
+Rule ID     : 4
+Protocol    : ICMP
+Port        : All
+Action      : Block
+Description : Disable Ping
+-------------------------------------
+Rule ID     : icmp port block
+Protocol    : TCP
+Port        : 555
+Action      : Allow
+Description : your system is invalid
+-------------------------------------
+
+Total Firewall Rules: 5
